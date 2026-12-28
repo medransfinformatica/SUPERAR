@@ -1,0 +1,45 @@
+SUPERAR - La Aventura Celeste y Blanca
+
+DESCRIPCIÓN
+Superar es un juego de plataformas con un robot argentino como protagonista.
+Recorré el país, desde Plaza de Mayo y las Cataratas del Iguazú hasta el
+Glaciar Perito Moreno. Saltá, disparale a las máquinas, usá poderes para volar o
+correr a toda velocidad y derrotá al Titán que espera al final de cada mundo.
+8 mundos y 32 niveles para superar.
+================================
+
+Cómo jugar:
+1. Descomprimí el ZIP.
+2. Abrí index.html con Chrome, Edge o Firefox.
+3. No requiere instalación ni conexión a internet.
+
+Controles PC:
+- Flechas o A/D: moverse
+- Espacio o W: saltar
+- X: disparo de energía
+- C: ataque especial (consume 30 de energía)
+
+Celular:
+- Usá los botones táctiles que aparecen debajo del juego.
+
+Contenido:
+- 8 mundos con 4 niveles cada uno (32 niveles en total).
+- Plataformas, monedas/estrellas, enemigos y progresión.
+- Robot celeste y blanco dibujado en pixel art.
+- Disparo, ataque especial, salto y daño.
+- Jefe final: Rey Sombra, con barra de vida.
+- Compatible con pantallas de escritorio y móviles.
+
+Es un prototipo jugable original inspirado en los juegos clásicos de plataformas.
+
+
+NUEVO
+- El robot usa tus sprites (carpeta sprites).
+- Botón "Pantalla completa" para PC, TV y celular.
+- En el celular, jugá con el teléfono acostado.
+
+DISPARO: tocá para tirar; mantené apretado y soltá para el súper disparo.
+DOBLE SALTO: saltá otra vez en el aire. DESLIZARSE: Z, Shift o el botón ».
+VILLANO GIGANTE: nivel 4 de cada mundo.
+SONIDO: botón "Sonido" o tecla M para silenciar.
+PODERES (10 segundos): alas = volar (mantené salto), sol = invencible, rayo = súper velocidad.
